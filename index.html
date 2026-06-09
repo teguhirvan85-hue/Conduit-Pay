@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Conduit Pay — Treasury Overview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css?v=7" />
+</head>
+<body>
+  <div class="stage">
+  <div class="app">
+
+    <!-- decorative top glows -->
+    <div class="glow glow-a"></div>
+    <div class="glow glow-b"></div>
+    <div class="glow glow-c"></div>
+
+    <!-- ===================== SIDEBAR ===================== -->
+    <aside class="sidebar">
+      <div class="logo">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+          <path d="M15.5 6.5a6 6 0 1 0 0 11" stroke="#6C5CE7" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="9" cy="12" r="2.4" fill="#5A4CE9"/>
+        </svg>
+      </div>
+
+      <nav class="nav nav-top">
+        <button class="nav-item active" title="Overview">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        </button>
+        <button class="nav-item" title="Transactions">
+          <svg viewBox="0 0 24 24"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>
+        </button>
+        <button class="nav-item" title="Payouts">
+          <svg viewBox="0 0 24 24"><path d="M12 20V5M6 11l6-6 6 6"/></svg>
+        </button>
+        <button class="nav-item" title="Balances">
+          <svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18"/><circle cx="17" cy="14.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+        </button>
+        <button class="nav-item" title="Connections">
+          <svg viewBox="0 0 24 24"><path d="M9 15l-2 2a3.5 3.5 0 0 1-5-5l2-2M15 9l2-2a3.5 3.5 0 0 1 5 5l-2 2M9 14l6-4"/></svg>
+        </button>
+        <button class="nav-item" title="Webhooks">
+          <svg viewBox="0 0 24 24"><path d="M13 3 4 14h7l-1 7 9-11h-7l1-7Z"/></svg>
+        </button>
+        <button class="nav-item" title="API Keys">
+          <svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="4"/><path d="M11 11l8 8M16 16l2-2M14 14l3-3"/></svg>
+        </button>
+        <button class="nav-item" title="Logs">
+          <svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M9 8h6M9 12h6M9 16h4"/></svg>
+        </button>
+        <button class="nav-item" title="Compliance">
+          <svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z"/><path d="M9 12l2 2 4-4"/></svg>
+        </button>
+      </nav>
+
+      <nav class="nav nav-bottom">
+        <button class="nav-item" title="Settings">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
+        </button>
+        <div class="avatar-rail"><img src="assets/avatar.png" alt="Andrew Park" /></div>
+      </nav>
+    </aside>
+
+    <!-- ===================== MAIN ===================== -->
+    <main class="main">
+
+      <!-- Top Bar -->
+      <header class="topbar">
+        <h1>Treasury Overview <span class="title-sep">·</span> <span class="title-date mono">May 21, 2026</span></h1>
+        <div class="topbar-actions">
+          <button class="btn btn-ghost">
+            <span class="org-mark">L</span>
+            <span>Lumi.work</span>
+            <svg class="i" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <button class="btn btn-ghost env-pill">
+            <span class="dot dot-live"></span>
+            <span>LIVE</span>
+          </button>
+          <button class="btn btn-primary">
+            <svg class="i" viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M12 3v12M8 7l4-4 4 4"/></svg>
+            <span>Share report</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Environment Banner -->
+      <div class="env-banner mono">
+        <span class="dot dot-live"></span>
+        <span class="eb-strong">LIVE</span>
+        <span class="eb-sep">·</span>
+        <span>API v2026.05</span>
+        <span class="eb-sep">·</span>
+        <span>Region: US-EAST-1</span>
+        <span class="eb-sep">·</span>
+        <span>Last incident: 47 days ago</span>
+      </div>
+
+      <div class="content">
+        <!-- ============ LEFT COLUMN ============ -->
+        <section class="col-left">
+
+          <!-- Hero cards: Treasury / Pending / Reserve -->
+          <div class="stats-row">
+            <!-- C — Total Treasury Balance -->
+            <div class="card hero">
+              <p class="hero-label">Total Treasury Balance</p>
+              <p class="hero-value mono">$2,847,322.18</p>
+              <p class="hero-sub mono">≈ €2.61M</p>
+              <div class="chips">
+                <span class="chip"><b>USD</b> <span class="mono">$1,840,221</span></span>
+                <span class="chip chip-usdc"><b>USDC</b> <span class="mono">$620,000</span></span>
+                <span class="chip"><b>EUR</b> <span class="mono">€240,500</span></span>
+                <span class="chip"><b>GBP</b> <span class="mono">£147,800</span></span>
+                <span class="chip"><b>SGD</b> <span class="mono">$98,700</span></span>
+              </div>
+            </div>
+
+            <!-- D — Pending Settlements -->
+            <div class="card hero">
+              <p class="hero-label">Pending Settlements</p>
+              <p class="hero-value mono">$184,720</p>
+              <p class="hero-sub">23 settlements in queue</p>
+              <div class="mini-list">
+                <div class="mini-row"><span class="mini-dot amber"></span><span class="mini-desc">Pay-out batch SG → bank</span><span class="mini-eta mono">ETA 12 min</span></div>
+                <div class="mini-row"><span class="mini-dot teal"></span><span class="mini-desc">USDC bridge to L2</span><span class="mini-eta mono">ETA 4 min</span></div>
+                <div class="mini-row"><span class="mini-dot"></span><span class="mini-desc">EUR SEPA outgoing</span><span class="mini-eta mono">tomorrow 03:00 UTC</span></div>
+              </div>
+            </div>
+
+            <!-- E — Regulatory Reserve Ratio -->
+            <div class="card hero">
+              <p class="hero-label">Regulatory Reserve Ratio</p>
+              <div class="reserve-head">
+                <span class="hero-value mono">127.4%</span>
+                <span class="badge badge-healthy">Healthy</span>
+              </div>
+              <div class="reserve-bar">
+                <div class="reserve-fill" style="width:84.9%"></div>
+                <div class="reserve-marker" style="left:66.7%"><span class="mono">100%</span></div>
+              </div>
+              <p class="hero-caption">Above 100% minimum required by FinCEN · MAS</p>
+            </div>
+          </div>
+
+          <!-- F — Transaction Volume (30d) -->
+          <div class="card total-sales">
+            <div class="ts-head">
+              <div>
+                <p class="ts-title">Transaction Volume</p>
+                <div class="legend">
+                  <span class="lg"><span class="lg-dot s-payin"></span>Pay-in <b class="mono">$8.4M</b></span>
+                  <span class="lg"><span class="lg-dot s-payout"></span>Pay-out <b class="mono">$7.2M</b></span>
+                  <span class="lg"><span class="lg-dot s-stable"></span>Stablecoin <b class="mono">$1.8M</b></span>
+                </div>
+              </div>
+              <div class="seg">
+                <button class="seg-item">7d</button>
+                <button class="seg-item active">30d</button>
+                <button class="seg-item">90d</button>
+                <button class="seg-item">12m</button>
+              </div>
+            </div>
+            <div class="ts-chart" id="volChart">
+              <div class="ts-grid">
+                <span style="top:6%"><i>$1.2M</i></span>
+                <span style="top:31%"><i>$900K</i></span>
+                <span style="top:56%"><i>$600K</i></span>
+                <span style="top:81%"><i>$300K</i></span>
+              </div>
+              <div class="ts-xaxis" id="volXAxis"></div>
+            </div>
+          </div>
+
+          <!-- G — Live Transaction Stream -->
+          <div class="card stream">
+            <div class="stream-head">
+              <p class="card-title">Live Transaction Stream</p>
+              <span class="live-tag"><span class="dot dot-live"></span>Live</span>
+            </div>
+            <div class="tbl">
+              <div class="tbl-head">
+                <span>Time</span><span>ID</span><span>Description</span><span>Status</span><span class="ta-r">Amount</span>
+              </div>
+              <div class="tbl-row">
+                <span class="mono col-time">11:42:08</span>
+                <span class="mono col-id">TXN-8a4f2</span>
+                <span class="col-desc">Pay-in · invoice #4821</span>
+                <span class="col-status"><span class="pill pill-settled"><span class="dot"></span>Settled</span></span>
+                <span class="mono ta-r col-amt">$4,820.00</span>
+              </div>
+              <div class="tbl-row">
+                <span class="mono col-time">11:42:01</span>
+                <span class="mono col-id">TXN-8a4f1</span>
+                <span class="col-desc">Stablecoin bridge → Polygon</span>
+                <span class="col-status"><span class="pill pill-confirmed"><span class="dot"></span>Confirmed</span></span>
+                <span class="mono ta-r col-amt">$12,400.00 <span class="ccy">USDC</span></span>
+              </div>
+              <div class="tbl-row">
+                <span class="mono col-time">11:41:54</span>
+                <span class="mono col-id">TXN-8a4f0</span>
+                <span class="col-desc">Pay-out · freelancer batch (43)</span>
+                <span class="col-status"><span class="pill pill-processing"><span class="dot"></span>Processing</span></span>
+                <span class="mono ta-r col-amt">$18,750.00</span>
+              </div>
+              <div class="tbl-row">
+                <span class="mono col-time">11:41:38</span>
+                <span class="mono col-id">TXN-8a4ef</span>
+                <span class="col-desc">KYC verification · merchant ID 8842</span>
+                <span class="col-status"><span class="pill pill-approved"><span class="dot"></span>Approved</span></span>
+                <span class="mono ta-r col-amt col-amt-empty">—</span>
+              </div>
+              <div class="tbl-row">
+                <span class="mono col-time">11:41:22</span>
+                <span class="mono col-id">TXN-8a4ee</span>
+                <span class="col-desc">Pay-in · subscription</span>
+                <span class="col-status"><span class="pill pill-settled"><span class="dot"></span>Settled</span></span>
+                <span class="mono ta-r col-amt">$890.00</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ RIGHT COLUMN ============ -->
+        <aside class="col-right">
+
+          <!-- H — System Reliability -->
+          <div class="card reliability">
+            <div class="rel-head">
+              <p class="card-title">System Reliability</p>
+              <span class="rel-ok mono">All systems operational</span>
+            </div>
+
+            <div class="rel-tile">
+              <div class="rel-tile-top">
+                <span class="rel-label">Uptime · 30d</span>
+                <span class="rel-value mono">99.97%</span>
+              </div>
+              <div class="rel-spark" id="upSpark"></div>
+            </div>
+
+            <div class="rel-tile">
+              <div class="rel-tile-top">
+                <span class="rel-label">API latency · p95</span>
+                <span class="rel-value mono">124ms</span>
+              </div>
+              <div class="rel-bar">
+                <div class="rel-bar-fill" style="width:62%"></div>
+                <span class="rel-bar-ref" style="left:100%"></span>
+              </div>
+              <span class="rel-ref mono">200ms target</span>
+            </div>
+
+            <div class="rel-tile rel-tile-last">
+              <div class="rel-tile-top">
+                <span class="rel-label">Settlement success</span>
+                <span class="rel-value mono">99.84%</span>
+              </div>
+              <div class="rel-bar">
+                <div class="rel-bar-fill green" style="width:99.84%"></div>
+              </div>
+            </div>
+
+            <a class="rel-link" href="#">Status page <span class="mono">· status.conduit.dev</span> →</a>
+          </div>
+
+          <!-- I — Currency Corridor Table -->
+          <div class="card corridors">
+            <div class="cor-head">
+              <p class="card-title">Currency Corridors</p>
+              <span class="cor-sub">30-day</span>
+            </div>
+            <div class="cor-tbl">
+              <div class="cor-thead">
+                <span>Corridor</span><span class="ta-r">Volume</span><span class="ta-r">Fee</span><span class="ta-r">Time</span><span class="ta-r">Success</span><span class="ta-c">●</span>
+              </div>
+              <div class="cor-row">
+                <span class="cor-name">USD → EUR</span><span class="mono ta-r">$1.2M</span><span class="mono ta-r">0.34%</span><span class="mono ta-r">14 min</span><span class="mono ta-r">99.8%</span><span class="ta-c"><span class="dot dot-live"></span></span>
+              </div>
+              <div class="cor-row">
+                <span class="cor-name">USD → GBP</span><span class="mono ta-r">$480K</span><span class="mono ta-r">0.41%</span><span class="mono ta-r">22 min</span><span class="mono ta-r">99.6%</span><span class="ta-c"><span class="dot dot-live"></span></span>
+              </div>
+              <div class="cor-row cor-usdc">
+                <span class="cor-name">USD → USDC</span><span class="mono ta-r">$620K</span><span class="mono ta-r">0.18%</span><span class="mono ta-r">2 min</span><span class="mono ta-r">99.9%</span><span class="ta-c"><span class="dot dot-live"></span></span>
+              </div>
+              <div class="cor-row">
+                <span class="cor-name">EUR → USD</span><span class="mono ta-r">$890K</span><span class="mono ta-r">0.32%</span><span class="mono ta-r">18 min</span><span class="mono ta-r">99.7%</span><span class="ta-c"><span class="dot dot-live"></span></span>
+              </div>
+              <div class="cor-row cor-usdc">
+                <span class="cor-name">EUR → USDC</span><span class="mono ta-r">$340K</span><span class="mono ta-r">0.22%</span><span class="mono ta-r">4 min</span><span class="mono ta-r">99.9%</span><span class="ta-c"><span class="dot dot-live"></span></span>
+              </div>
+              <div class="cor-row cor-total">
+                <span class="cor-name">All corridors</span><span class="mono ta-r">$3.53M</span><span class="mono ta-r">0.29%</span><span class="mono ta-r">12 min</span><span class="mono ta-r">99.8%</span><span class="ta-c"><span class="dot dot-live"></span></span>
+              </div>
+            </div>
+            <div class="cor-foot">
+              <div class="cor-note">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M13 3 4 14h7l-1 7 9-11h-7l1-7Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                <span>USDC corridors settle in <b>2–4 min</b> at <b>~0.2%</b> fee — vs <b>14–22 min</b> on fiat rails.</span>
+              </div>
+              <a class="cor-link" href="#">View all corridors <span>→</span></a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+  </div>
+  </div>
+  <script src="charts.js?v=6"></script>
+</body>
+</html>
